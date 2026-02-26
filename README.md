@@ -33,7 +33,10 @@ The web app calls:
 If you want internet access to your local model:
 
 ```bash
-cloudflared tunnel --url http://127.0.0.1:8000
+npm run tunnel:model
 ```
 
-Then set `MODEL_API_URL` to the tunnel URL + `/v1/chat`.
+The script prints:
+- `MODEL_API_URL=https://<random>.trycloudflare.com/v1/chat`
+
+Use that value in Vercel environment variables.
